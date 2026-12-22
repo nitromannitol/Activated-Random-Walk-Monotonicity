@@ -1,5 +1,8 @@
 # Activated random walk: monotonicity and the infinite-volume limit, in Lean 4
 
+[![CI](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/build.yml/badge.svg)](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/build.yml)
+[![Comparator audit](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/comparator.yml/badge.svg)](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/comparator.yml)
+
 A formalization in Lean 4 with Mathlib. Author: Ahmed Bou-Rabee.
 
 Activated random walk on finite networks with killing: jump probabilities `P` with row sums at most
