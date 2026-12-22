@@ -1,0 +1,20 @@
+{
+  "challenge_module": "ArwMonotonicityAudit.Challenge",
+  "solution_module": "ArwMonotonicityAudit.Solution",
+  "theorem_names": [
+    "ArwMonotonicityAudit.lawIsProbability",
+    "ArwMonotonicityAudit.restrictAdmissible",
+    "ArwMonotonicityAudit.inputMonotonicity",
+    "ArwMonotonicityAudit.domainMonotonicity",
+    "ArwMonotonicityAudit.wiredSampling",
+    "ArwMonotonicityAudit.gridAdmissible",
+    "ArwMonotonicityAudit.wiredDomination",
+    "ArwMonotonicityAudit.wiredLimit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
