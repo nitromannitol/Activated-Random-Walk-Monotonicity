@@ -1,5 +1,8 @@
 # Activated random walk: monotonicity and the infinite-volume limit, in Lean 4
 
+[![CI](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/build.yml)
+[![Comparator audit](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/comparator.yml/badge.svg?branch=main)](https://github.com/nitromannitol/Activated-Random-Walk-Monotonicity/actions/workflows/comparator.yml)
+
 **This formalization now lives in [ARW-Critical](https://github.com/nitromannitol/ARW-Critical), in
 [`lean/arw-monotonicity`](https://github.com/nitromannitol/ARW-Critical/tree/main/lean/arw-monotonicity).**
 The statements, the build instructions, the credit and further changes are there.
